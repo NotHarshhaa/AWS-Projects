@@ -1,4 +1,11 @@
-# Real-World AWS Projects For Learning from Beginner to Advanced ♐
+<h1 align="center">Real-World AWS Projects For Learning from Beginner to Advanced ♐</h1>
+
+<p align="center">
+  Hands-on AWS projects with step-by-step guides,<br />
+  covering core services, Infrastructure as Code, CI/CD, containers, serverless and monitoring.
+</p>
+
+<div align="center">
 
 [![Forks][forks-shield]][forks-url]
 [![Stars][stars-shield]][stars-url]
@@ -6,6 +13,8 @@
 [![Last Commit][commit-shield]][commit-url]
 [![Code of Conduct][coc-shield]][coc-url]
 [![Contributing][contrib-shield]][contrib-url]
+
+</div>
 
 <!-- MARKDOWN LINKS & IMAGES -->
 [forks-shield]: https://img.shields.io/github/forks/NotHarshhaa/AWS-Projects?style=for-the-badge&logo=github&logoColor=white&color=orange
@@ -26,7 +35,7 @@
 [contrib-shield]: https://img.shields.io/badge/Contributions-Welcome-ff69b4?style=for-the-badge&logo=gitbook&logoColor=white
 [contrib-url]: https://github.com/NotHarshhaa/AWS-Projects/blob/master/CONTRIBUTING.md
 
-![AWS-Projects](https://imgur.com/oxxhJRx.png)
+![AWS Projects: real-world AWS projects, beginner to advanced](./assets/banner.svg)
 
 ## 👥 **Project Ownership**
 
@@ -44,21 +53,21 @@
 
 🚀 **Real-world AWS projects for aspiring cloud engineers — Beginner to Advanced. Covers AWS services, Infrastructure as Code, CI/CD, containers, serverless, monitoring, and more. Hands-on learning with step-by-step guides.**
 
-![Welcome Badge](https://img.shields.io/badge/🚀%20Welcome-Learn%20AWS%20DevOps%20Through%20Hands--On%20Projects-10b981?style=for-the-badge&logo=amazonaws&logoColor=white)
-
 ---
 
 ## 🧠 **Purpose of the Repository**
+
+![Purpose: learn AWS by building real systems](./assets/section-purpose.svg)
 
 This repository serves as a comprehensive resource for aspiring AWS DevOps engineers to learn and implement real-world cloud projects. It includes guides and solutions for deploying scalable systems on AWS, such as deploying applications using 3-tier architecture, setting up scalable VPC architectures, implementing CI/CD pipelines with AWS services, and mastering infrastructure as code with AWS CloudFormation and Terraform.
 
 The README files provide detailed instructions for implementing these projects, emphasizing practical deployment steps, AWS best practices, security considerations, and cost optimization. Projects cover everything from basic EC2 deployments to advanced multi-region architectures with auto-scaling, load balancing, and monitoring.
 
-![Purpose of Repository](https://img.shields.io/badge/🎯%20Purpose-Comprehensive%20AWS%20DevOps%20Learning%20Hub-8b5cf6?style=for-the-badge&logo=amazonaws&logoColor=white)
-
 ---
 
 ## 🔍 **Analysis of Features and Technologies**
+
+![Features and tools: core services, CI/CD and serverless](./assets/section-features.svg)
 
 The repository demonstrates extensive use of AWS services and DevOps concepts, focusing on cloud infrastructure automation and best practices. It features technologies such as:
 
@@ -71,11 +80,11 @@ The repository demonstrates extensive use of AWS services and DevOps concepts, f
 
 These elements showcase a robust implementation of scalable, secure, and automated AWS architectures aligned with real-world enterprise practices.
 
-![Analysis of Features](https://img.shields.io/badge/🛠️%20Features%20&%20Technologies-AWS%20Services%2C%20CI%2FCD%2C%20Infrastructure%20as%20Code-10b981?style=for-the-badge&logo=amazonaws&logoColor=white)
-
 ---
 
 ## 🌐 **Real-time AWS DevOps Projects Showcase**
+
+[![Project showcase: browse the projects on the web](./assets/section-showcase.svg)](https://projects.prodevopsguytech.com)
 
 To improve readability and accessibility for users, this repository is also available as a modern and responsive web interface.
 
@@ -83,11 +92,11 @@ A website showcasing a curated list of major real-time AWS DevOps and Cloud proj
 
 🔗 **Explore the site**: [projects.prodevopsguytech.com](https://projects.prodevopsguytech.com)
 
-![Showcase Website](https://img.shields.io/badge/🌐%20Project%20Showcase-Next.js%20+%20Tailwind%20UI-0ea5e9?style=for-the-badge&logo=vercel&logoColor=white)
-
 ---
 
 ## 🔗 **Related DevOps Projects Repository**
+
+[![DevOps projects: the main repository, beyond AWS](./assets/section-devops.svg)](https://github.com/NotHarshhaa/DevOps-Projects)
 
 For comprehensive DevOps projects covering various technologies and platforms beyond AWS, visit our main DevOps Projects repository:
 
@@ -102,11 +111,11 @@ For comprehensive DevOps projects covering various technologies and platforms be
 
 🔗 **Visit the main repository**: [https://github.com/NotHarshhaa/DevOps-Projects](https://github.com/NotHarshhaa/DevOps-Projects)
 
-![Related Projects](https://img.shields.io/badge/📚%20Related%20Projects-Comprehensive%20DevOps%20Learning%20Hub-green?style=for-the-badge&logo=github&logoColor=white)
-
 ---
 
 ## **Repository Contents for AWS DevOps Projects from Beginner to Advanced Levels**
+
+![All projects: services and level for each project](./assets/section-projects.svg)
 
 > [!IMPORTANT]
 >
@@ -125,11 +134,11 @@ For comprehensive DevOps projects covering various technologies and platforms be
 | **[AWS-Project-03](./AWS-Project-03)** | EC2 with Application Load Balancer vs S3 Static Website Hosting | EC2, ALB, S3, Ansible, Nginx | `Beginner` / `Intermediate` |
 | **[AWS-Project-04](./AWS-Project-04)** | MailMatrix: Serverless Bulk Email Notification & Dispatch System | Lambda, S3, SES, EventBridge, CloudWatch, SNS, CloudFormation | `Intermediate` / `Advanced` |
 
-![AWS DevOps Levels](https://img.shields.io/badge/📂%20AWS%20DevOps%20Projects-Beginner%20to%20Advanced-blueviolet?style=for-the-badge&logo=amazonaws&logoColor=white)
-
 ---
 
 ## **Integration of AWS DevOps Technology with Other Technologies**
+
+![Integrations: AWS with ML, Git, CI/CD and containers](./assets/section-integrations.svg)
 
 > [!NOTE]
 > _In the modern tech landscape, AWS DevOps doesn't exist in isolation. It intersects with a variety of other technologies, enhancing and being enhanced by them. This repository includes projects that integrate AWS DevOps with several key technologies, allowing you to see how these integrations work in real-world scenarios._
@@ -141,11 +150,11 @@ For comprehensive DevOps projects covering various technologies and platforms be
 > - **Containerization (Docker, Kubernetes):** Use container technologies with AWS ECS, EKS, and Fargate to ensure applications run consistently across different environments.
 > - **Infrastructure as Code:** Master Terraform and AWS CloudFormation for managing infrastructure through code.
 
-![Integration](https://img.shields.io/badge/🔗%20AWS%20DevOps%20+%20Other%20Technologies-Seamless%20Integration-green?style=for-the-badge&logo=amazonaws&logoColor=white)
-
 ---
 
 ## **Project Scope**
+
+![Project scope: from deployment to disaster recovery](./assets/section-scope.svg)
 
 > [!IMPORTANT]
 > The projects span a wide array of topics within the AWS DevOps domain, each designed to provide practical experience and insights into real-world scenarios. Here's a detailed look at the areas covered:
@@ -158,8 +167,6 @@ For comprehensive DevOps projects covering various technologies and platforms be
 > - **Scalability & Performance Optimization:** Understand how to scale applications using Auto Scaling, Load Balancers, and performance optimization techniques.
 > - **Cost Optimization:** Master techniques to optimize AWS costs while maintaining performance and reliability.
 > - **Disaster Recovery & High Availability:** Implement backup strategies, multi-region deployments, and disaster recovery procedures.
-
-![Project Scope](https://img.shields.io/badge/🛠️%20Project%20Scope-Hands--on%20AWS%20DevOps%20Coverage-blue?style=for-the-badge&logo=amazonaws&logoColor=white)
 
 ---
 
@@ -174,8 +181,6 @@ For comprehensive DevOps projects covering various technologies and platforms be
 > - **Community Engagement:** Join a community of like-minded learners and professionals. Share your projects, seek feedback, and collaborate on exciting AWS DevOps initiatives.
 > - **Certification Preparation:** Many projects align with AWS certification paths, helping you prepare for AWS Certified DevOps Engineer, Solutions Architect, and other AWS certifications.
 
-![Why Explore This Repository](https://img.shields.io/badge/📚%20Why%20Explore%20This%20Repository%3F-Unlock%20AWS%20DevOps%20Mastery-brightgreen?style=for-the-badge&logo=amazonaws&logoColor=white)
-
 ---
 
 ## **Code of Conduct**
@@ -189,6 +194,8 @@ For comprehensive DevOps projects covering various technologies and platforms be
 ---
 
 ## **Contribute and Collaborate**
+
+[![Contribute: fork, build and open a pull request](./assets/section-contribute.svg)](./CONTRIBUTING.md)
 
 > [!TIP]
 > This repository thrives on community contributions and collaboration. Here's how you can get involved:
@@ -218,16 +225,12 @@ For comprehensive DevOps projects covering various technologies and platforms be
 
 **If you find this helpful, don't forget to give this repository a star. Your support matters!** ⭐
 
-![Star Badge](https://img.shields.io/badge/⭐%20Support-Give%20a%20Star%20if%20You%20Like%20It-ffd700?style=for-the-badge&logo=github&logoColor=white)
-
 ---
 
 ## 🛠️ **Author & Community**
 
 This project is crafted by **[Harshhaa](https://github.com/NotHarshhaa)** 💡  
 I'd love to hear your feedback! Feel free to share your thoughts.  
-
-![Author Badge](https://img.shields.io/badge/🛠️%20Author%20&%20Community-Crafted%20with%20Passion%20by%20Harshhaa-8a2be2?style=for-the-badge&logo=github&logoColor=white)
 
 ---
 
@@ -240,5 +243,3 @@ I'd love to hear your feedback! Feel free to share your thoughts.
 ## 📢 **Stay Connected**
 
 ![Follow Me](https://imgur.com/2j7GSPs.png)
-
-![Stay Connected](https://img.shields.io/badge/📢%20Stay%20Connected-Join%20our%20AWS%20DevOps%20Community-orange?style=for-the-badge&logo=amazonaws&logoColor=white)
